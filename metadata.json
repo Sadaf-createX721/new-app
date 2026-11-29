@@ -1,0 +1,6 @@
+{
+  "name": "ScholaGrid",
+  "description": "Conflict-free academic timetable builder for schools, colleges, and universities with first-period exclusivity and instant master grids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
